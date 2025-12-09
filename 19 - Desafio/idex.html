@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site Simples</title>
+</head>
+<body>
+    <!-- cabeçalho do site /</title -->
+    <header>
+        <!-- <h1>Título visivel
+            <!- NAV menu de navegação -->
+             <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="lista">Listas</a></li>
+                    <li><a href="tabela">Contato</a></li>
+                    <li><a href="Contato">Contato</a></li>
+                    <li><a href="https://www.senac.br" target="_blank" rel="noopener noreferrer">Link exterior</a></li>
+                    <!-- âncora externa -->
+                </ul>
+                </nav>
+                </header>
+                <!-- Main conteúdo principal da página -->
+                 <Main id="inicio">
+                    <!-- SELECIONE bloco de conteúdo -->
+                     <section aria-tabel tedbay="sobre">
+                        <h2 id="sobre">sobre este site</h2>
+                        <p>Este é um exemplo <strong>somente com HTML</strong> contendo as tags solicitadas: titulo, paragafos,
+                            imagem, navegação, listas, ancoras, formulários, selects, rádio, botões, main, section,tabela, 
+                            header e footer.
+                         </p>   <!-- paragrafo</p> -->
+                         <!-- IMAGEN com texto alternativo -->
+                          <figure>
+                            <img src="https://picsun.photos/800/300"
+                            <img src="imagem ilustrativa gerada aleatoriamente" 
+                            alt="800" height="300" />"
+                            <figcaption>Imagem ilustrativa (via picsun.photos)</figcaption>
+                            </figure>
+                            </section>
+                            <!-- SECTION Listas -->
+                             <section id="lista" aria-label Ledby="listas">
+                                <h2 id="Listas">Exemplos de Listas</h2>
+                                
+                                <h3>Lista não Ordenada (ul)</h3>
+                                <ul>
+                                    <li>Item A</li>
+                                    <li>Item B</li>
+                                    <LI>Item C</LI>
+                                <!-- </ul> lista não ordenada -->
+
+                                <h3>Listas ordenada (ol)</h3>
+                                <ol>
+                                    <li>Passo 1</li>
+                                    <li>Passo 2</li>
+                                    <li>Passo 3</li>
+                                    <ol><!-- </ol>lista ordenada -->
+                             </section>
+
+                             <!-- SECTION Tabela -->
+                              <section id="tabela" aria-Label Ledboy="dados">
+                                <h2 id="dados">Tabela de Exemplo</h2>
+                                <table border="1" cellpadding="8" cellspacing="0">
+                                    <caption>Usuários cadastros</caption>
+                                    <thead>
+                                        <tr>
+                                            <th>Nome</th>
+                                            <th>Email</th>
+                                            <th>Perfil</th>
+                                            </tr>
+                                            </thead>
+                                            <tbdy>
+                                                <tr>
+                                                    <td>Ana</td>
+                                                    <td>ana@exemple.com</td>
+                                                    <td>Admin</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Gilmar</td>
+                                                        <td>gilmar.fb2014@gmail.com</td>
+                                                        <td>Editor</td>
+                                                        </tr>
+                                                        <tr>
+                                                        </td>Carla</tr>
+                                                        <td>carla@exemlo.com</td>
+                                                        <td>Leitor</td>
+                                                        <tr>
+                                                            </tr>
+                                                            </tbdy>
+                                                            </table> <!-- </table>table -->
+                                                            </section>
+
+                                                            <!-- SECTION Formulário -->
+                                                             <section id="contato" aria-Label ledby="formtittulo">
+                                                                <h2 id="formtitulo">Formulário</h2>
+                                                                <!-- FORM exemplo simples, apenas HTML -->
+                                                                 <form action="#" metthod="get">
+                                                                <!--FORM exemplo texto -->
+                                                                 <p>
+                                                                    <label for="nome">Nome:</label>
+                                                                    <impt type="text" id="nome" nome="nome" placeholder="Seu nome" required />
+                                                                    </p>
+
+                                                                    <!-- Campo email -->
+                                                                     <p>
+                                                                        <label for="email">Email:</label>
+                                                                        <input type="email" id="email nome="email" placeholder="voce@email.com" required />
+                                                                     </p>
+
+                                                                     <!-- SELECT: escolha o assunto -->
+                                                                      <p>
+                                                                        <label for="assunto">assunto:</label>
+                                                                        <select id="assunto" nome="assunto" required>
+                                                                            <option value="" selected disabled>Selecione...</option>
+                                                                            <option value="duvida">Duvida</option>
+                                                                            <option value="elogio">Elogio</option>
+                                                                            </select>
+                                                                            </p>
+
+                                                                        <!-- RADIO preferencia de contato -->
+
+                                                                        
+                                                                             <fieldset>
+                                                                                <legend>Como prefere ser contado</legend>
+                                                                                <label>
+                                                                                    <input type="radio" nome="contato" value="email" required /> Email
+                                                                                    </label>
+                                                                                    <label>
+                                                                                        <input type="radio" nome="contato" value="telefone" /> telefone
+                                                                                        </label>
+                                                                                        </fieldset>
+
+                                                                                        <!-- CHECKBOX:consentimentos -->
+                                                                                    <fieldset>
+                                                                                        <legend>
+                                                                                            Preferencias
+                                                                                        </legend>
+                                                                                        <label >
+                                                                                            <input type="checkbox" nome="novidaes"> /> Quero receber novidades por email
+                                                                                            <label>
+                                                                                    
+                                                                                            </label>
+                                                                                            <label>
+                                                                                                <input type="checkbox" nnome="termos" required /> Li e aceito os termos
+                                                                                                
+                                                                                                    
+                                                                                                </label>
+                                                                                                <fieldset>
+                                                                                                    <!-- BUTTONS: enviar e limpar -->
+                                                                                                     <p>
+                                                                                                        <button type="submit">Enviar</button>
+                                                                                                        <button type="submit">limpar</button>
+                                                                                                        </p>
+                                                                                                    </form>
+
+                                                                                                            <!-- ÂNCORA para voltar ao tempo -->
+                                                                                                             <p><a heref="inicio">Voltar ao inicio</a></p>
+                                                                                                             </select>
+                                                                                                             </main>
+
+                                                                                                             <!-- FOOTER: rodapé do site -->
+                                                                                                              <footer>
+                                                                                                                <p>&copy; 2005 Meu site simples. Todos direitos reservados.</p>
+                                                                                                                </footer>
+                                                                                                            </body>
+                                                                                                            </html>
+                                                                                                                    
+                                                                                                
+                                                                      
+                                                                                                        
+                                                                                                    
+                                                                                                     
+                                                                                                </fieldset>
+                                                                                            </label>
+                                                                                        </label>
+                                                                                    </fie
+
+                                                        
+
+
+
+
+
+                
+
+                     
+                             
+
+
+                        
+                            
+
+</body>
+</html>
